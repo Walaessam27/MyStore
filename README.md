@@ -24,12 +24,14 @@ A responsive single-page e-commerce storefront application built with **Angular 
 
 ## 📂 Project Structure
 ```text
-├── src/
-│   └── app/              # Components, services, models & routing modules
-├── angular.json          # Angular workspace & build configuration
-├── karma.conf.js         # Karma test runner configuration
-├── tsconfig.json         # TypeScript compiler configuration
-└── package.json          # Dependencies & npm scripts
+├── my-store/                 # Main Angular v17 application directory
+│   ├── src/
+│   │   └── app/              # Components, services, models & routing modules
+│   ├── angular.json          # Angular workspace & build configuration
+│   ├── karma.conf.js         # Karma test runner configuration
+│   ├── tsconfig.json         # TypeScript compiler configuration
+│   └── package.json          # Dependencies & npm scripts
+└── package.json              # Root starter configuration
 ```
 
 ---
@@ -39,7 +41,7 @@ A responsive single-page e-commerce storefront application built with **Angular 
 1. **Clone the repository**
    ```bash
    git clone https://github.com/Walaessam27/MyStore.git
-   cd MyStore
+   cd MyStore/my-store
    ```
 
 2. **Install dependencies**
